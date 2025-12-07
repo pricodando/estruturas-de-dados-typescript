@@ -16,6 +16,8 @@
     "typescript": "^5.9.3"
   },
   "dependencies": {
+    "@datastructures-js/queue": "^4.3.0",
+    "@datastructures-js/stack": "^3.1.6",
     "@types/readline-sync": "^1.4.8",
     "readline-sync": "^1.4.10"
   }
